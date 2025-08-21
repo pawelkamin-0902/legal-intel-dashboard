@@ -1,0 +1,10 @@
+# dependencies
+/venv
+/env
+
+# misc
+.env
+
+#python cache files
+__pycache__
+
